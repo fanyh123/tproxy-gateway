@@ -1,3 +1,5 @@
+
+
 # 说明
 v2ray版ss-tproxy项目的docker，加入koolproxy，实现docker中的透明网关及广告过滤，目前有`x86_64`及`aarch64`两个版本，`aarch64`适用于PHICOMM N1。
 # 快速开始
@@ -9,11 +11,11 @@ echo "0       2       *       *       *       /init.sh" > ~/docker/tproxy-gatewa
 # 下载gfwlist.ext黑名单文件
 wget -p ~/docker/tproxy-gateway https://raw.githubusercontent.com/lisaac/tproxy-gateway/master/gfwlist.ext
 
-# 下载ss-config.conf配置文件
+# 下载ss-tproxy.conf配置文件
 wget -P ~/docker/tproxy-gateway https://raw.githubusercontent.com/lisaac/tproxy-gateway/master/ss-tproxy.conf
 
-# 配置ss-config.conf
-vi ~/docker/tproxy-gateway/ss-config.conf
+# 配置ss-tproxy.conf
+vi ~/docker/tproxy-gateway/ss-tproxy.conf
 
 # 下载v2ray.conf配置文件
 wget -P ~/docker/tproxy-gateway https://raw.githubusercontent.com/lisaac/tproxy-gateway/master/v2ray.conf 
